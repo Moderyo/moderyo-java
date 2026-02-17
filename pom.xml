@@ -155,4 +155,12 @@
             </plugin>
         </plugins>
     </build>
+
+    <distributionManagement>
+        <repository>
+            <id>github</id>
+            <name>GitHub Moderyo Apache Maven Packages</name>
+            <url>https://maven.pkg.github.com/Moderyo/moderyo-java</url>
+        </repository>
+    </distributionManagement>
 </project>

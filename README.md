@@ -2,8 +2,8 @@
 
 Official Java SDK for the [Moderyo](https://moderyo.com) Content Moderation API.
 
-[![Maven Central](https://img.shields.io/maven-central/v/com.moderyo/moderyo-sdk)](https://central.sonatype.com/artifact/com.moderyo/moderyo-sdk)
-[![CI](https://github.com/moderyo/moderyo-java/actions/workflows/ci.yml/badge.svg)](https://github.com/moderyo/moderyo-java/actions/workflows/ci.yml)
+[![GitHub](https://img.shields.io/github/v/release/Moderyo/moderyo-java)](https://github.com/Moderyo/moderyo-java/packages)
+[![CI](https://github.com/Moderyo/moderyo-java/actions/workflows/ci.yml/badge.svg)](https://github.com/Moderyo/moderyo-java/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Installation
@@ -219,6 +219,13 @@ try {
 
 - Java 11+
 - Dependencies: OkHttp 4.x, Jackson 2.x, SLF4J 2.x
+
+## Links
+
+- **GitHub Packages:** [Moderyo/moderyo-java/packages](https://github.com/Moderyo/moderyo-java/packages)
+- **Documentation:** [docs.moderyo.com/sdk/java](https://docs.moderyo.com/sdk/java)
+- **Playground:** [playground-examples/java](https://github.com/Moderyo/playground-examples/tree/main/java)
+- **Website:** [moderyo.com](https://moderyo.com)
 
 ## License
 
